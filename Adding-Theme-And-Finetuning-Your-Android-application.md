@@ -1,5 +1,7 @@
 The golympian library for android support adding various built in theme in your application. The main them of the library is the **HeraTheme** which all other theme subclasses. Changing the theme of your application as as simple as just adding this one line of code in your base activity or any activity you which to change it theme.
 
+[SOURCE CODE FOR THEME CLASS](https://github.com/golympian/goandroid/blob/master/src/main/java/gig/library/golympian/utilities/Theme.java)
+
 ```java
 Theme.setTheme(activity, Theme.Themes.REDFIRE);
 ```
@@ -32,3 +34,4 @@ The currently supported themes are and can be assesed using two method : style a
 
 The screen shots of the first eight themes are shown below
 
+![themes_screenshots](https://github.com/golympian/goandroid/blob/master/images/themes.png)
