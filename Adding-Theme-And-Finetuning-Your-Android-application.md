@@ -37,7 +37,8 @@ The currently supported themes are and can be assesed using two method : style a
 |6     | COOLBLUE           | R.style.CoolBlue        | Theme.Themes.COOLBLUE        |
 |7     | AQUAMARINE         | R.style.AquaMarine      | Theme.Themes.AQUAMARINE      |
 |8     | BUTTER             | R.style.Butter          | Theme.Themes.BUTTER          |
-|9     | Dark               | R.style.Dark            | Theme.Themes.DARK          |
+|9     | DARK               | R.style.Dark            | Theme.Themes.DARK            |
+|9     | NIGHTWALKER        | R.style.NightWalker     | Theme.Themes.NIGHTWALKER     |
 
 The screen shots of the first eight themes are shown below
 
